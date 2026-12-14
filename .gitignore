@@ -1,0 +1,55 @@
+# Personal source documents and raw attachments
+rough/
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# Private profile, learning/session records, and contact-bearing CV snapshots
+
+context/*
+!context/current-state.md
+!context/decisions.md
+!context/glossary.md
+!context/intents.md
+
+
+# Generated builds, LaTeX intermediates, caches, and temporary files
+**/build/
+**/tmp/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+node_modules/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials/
+secrets/
+**/*credential*
+**/*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# Local/editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

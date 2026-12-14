@@ -1,0 +1,60 @@
+schema_version: "0.1"
+jd_id: JD-001
+assessment_date: "2026-12-12"
+timezone: Asia/Calcutta
+overall_fit: strong_core_partial_requirements
+profile_source: profile/confirmed-profile.json
+resume_source: rough/Aadar Tech.pdf
+master_cv: cv/versions/v0.1
+customized_cv: cv/versions/v0.2
+evidence_map:
+  - requirement: MongoDB, Express.js, React.js, Node.js
+    status: strong_evidence
+    evidence: Resume projects and MERN internship use all four technologies.
+  - requirement: HTML5, CSS3, JavaScript
+    status: evidence_listed
+    evidence: Resume lists all three.
+  - requirement: jQuery
+    status: gap
+    evidence: Not present in the confirmed profile or existing resume.
+  - requirement: REST API and backend development
+    status: strong_evidence
+    evidence: Internship backend work and REST API integration in both e-commerce projects.
+  - requirement: Database performance
+    status: gap
+    evidence: No benchmark, optimization result, query tuning, or performance evidence recorded.
+  - requirement: Frontend integration
+    status: strong_evidence
+    evidence: React storefront and admin UI connected to REST APIs with Axios; reusable React components recorded.
+  - requirement: Reusable, efficient, and testable code
+    status: partial_evidence
+    evidence: Reusable React components and Postman endpoint testing are recorded; no unit-test coverage or efficiency metric.
+  - requirement: Security protocols and data protection
+    status: partial_evidence
+    evidence: JWT, protected routes, role-based authorization, Authorization headers, and CORS debugging are recorded; broader data-protection protocols are not.
+  - requirement: Database schemas and documentation
+    status: gap
+    evidence: No confirmed schema-design or documentation deliverable is recorded.
+  - requirement: Unit testing
+    status: gap
+    evidence: Postman testing is recorded, but unit testing is not.
+  - requirement: Agile/Scrum and software development methodologies
+    status: gap
+    evidence: No Agile/Scrum or methodology evidence is recorded.
+tailoring:
+  emphasized:
+    - MERN stack
+    - REST API and backend development
+    - Frontend integration
+    - Reusable React components
+    - JWT-protected flows
+    - Postman endpoint testing
+  omitted_as_unsupported:
+    - jQuery
+    - Database performance
+    - Database schemas and documentation
+    - Unit testing
+    - Agile/Scrum
+application:
+  submitted: false
+  approval_required: true

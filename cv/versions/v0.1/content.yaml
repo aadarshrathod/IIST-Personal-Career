@@ -1,0 +1,69 @@
+schema_version: "0.1"
+cv_version: v0.1
+status: private_draft
+created: "2026-12-12"
+timezone: Asia/Calcutta
+target: general MERN Stack / Full Stack Developer roles with an AI-integration direction
+source_profile: profile/confirmed-profile.json
+source_resume: rough/Aadar Tech.pdf
+source_resume_sha256: E85BF6C3BD0FDF88BB808764E535FAD6005489FA0390262B9609A7200AA8CEC8
+release_controls:
+  application_use_approved: false
+  public_sharing_approved: false
+  linkedin_status: pending
+  project_links_verified: false
+  smart_society_included: false
+contact:
+  name: Aadarsh Rathod
+  headline: MERN Stack / Full Stack Developer | AI Integration Focus
+  email: aadarshrathod04@gmail.com
+  phone_source: existing resume
+  phone_allowed_use: CVs and job applications only
+  location: Indore, Madhya Pradesh, India
+  mobility: Open to Pune and other suitable IT cities for a good career opportunity
+  work_modes: [Remote, Hybrid, Work-from-office]
+  availability: Immediate joining
+  github: https://github.com/aadarshrathod
+  linkedin: pending
+summary: >-
+  MERN Stack / Full Stack Developer with hands-on experience building e-commerce
+  products, admin dashboards, REST APIs, JWT-protected flows, and Razorpay
+  payment integration. B.Tech graduate in Artificial Intelligence and Data
+  Science, now focused on becoming an AI-powered Full Stack Developer through
+  Machine Learning, Deep Learning, Generative AI, RAG, AI Agents, and Python.
+education:
+  institution: Chameli Devi Group of Institutions (CDGI)
+  affiliation: RGPV, Bhopal
+  location: Indore, Madhya Pradesh
+  degree: B.Tech in Artificial Intelligence and Data Science
+  completed: July 2026
+  graduation_year: 2026
+  cgpa: 6.9
+experience:
+  - title: MERN Stack Developer Intern
+    organization: Logical softTech
+    location: Indore
+    dates: Jul 2026 - Nov 2026
+    bullets:
+      - Built e-commerce backend features with Node.js, Express.js, and MongoDB.
+      - Implemented order processing for stock updates and cart clearing after successful orders.
+      - Contributed to Razorpay order creation and payment verification.
+      - Debugged JWT-protected requests and issues involving environment variables, cart totals, and CORS.
+projects:
+  - name: E-Commerce Web Application
+    technologies: [React.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB, Axios, Razorpay]
+    link: omitted_pending_verification
+  - name: E-Commerce Admin Management Dashboard
+    technologies: [React.js, React Router DOM, Node.js, Express.js, MongoDB, JWT]
+    link: omitted_pending_verification
+skills:
+  languages: [JavaScript (ES6+), HTML5, CSS3]
+  frameworks_and_web: [React.js, Node.js, Express.js, RESTful APIs, MVC Architecture]
+  authentication_and_payments: [JWT, Protected Routes, Role-Based Authorization, Razorpay]
+  developer_tools: [Git, GitHub, Postman, Axios, Multer, npm]
+  databases: [MongoDB, Mongoose, MySQL]
+  additional: [React Hooks, Context API, Async JavaScript, Responsive Web Design]
+leadership:
+  role: Public Relations Manager (PRM), Citronics 2K26, CDGI Indore
+  detail: Led and coordinated a team of 300+ members for the college annual tech fest.
+certificate: Git & GitHub Essentials - Version Control and Collaborative Development Workflows

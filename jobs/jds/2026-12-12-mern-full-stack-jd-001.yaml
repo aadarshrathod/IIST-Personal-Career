@@ -1,0 +1,42 @@
+schema_version: "0.1"
+jd_id: JD-001
+recorded_date: "2026-12-12"
+timezone: Asia/Calcutta
+status: private_jd_record
+source_type: user_provided
+original_url: pending
+employer: not_provided
+target_role: MERN / Full Stack Developer
+requirements:
+  - MongoDB
+  - Express.js
+  - React.js
+  - Node.js
+  - HTML5
+  - CSS3
+  - JavaScript
+  - jQuery
+  - REST API
+  - Backend development
+  - Database performance
+  - Frontend integration
+  - Reusable code
+  - Efficient code
+  - Testable code
+  - Security protocols
+  - Data protection
+  - Database schemas
+  - Documentation
+  - Unit testing
+  - Agile/Scrum
+  - Software development methodologies
+records:
+  fit_assessment_markdown: jobs/jds/2026-12-12-mern-full-stack-jd-001-fit.md
+  fit_assessment_yaml: jobs/jds/2026-12-12-mern-full-stack-jd-001-fit.yaml
+  master_cv: cv/versions/v0.1
+  customized_cv: cv/versions/v0.2
+  profile_snapshot: profile/confirmed-profile.json
+  original_resume: rough/Aadar Tech.pdf
+application:
+  submitted: false
+  approval_required: true

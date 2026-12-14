@@ -1,0 +1,188 @@
+{
+  "schema_version": "0.1",
+  "last_updated": "2026-12-12",
+  "timezone": "Asia/Calcutta",
+  "profile_status": "private_working_profile",
+  "person": {
+    "name": {
+      "value": "Aadarsh Rathod",
+      "evidence": "user-confirmed"
+    },
+    "resume_headline": {
+      "value": "Software Developer",
+      "evidence": "resume-sourced"
+    },
+    "contact": {
+      "email": {
+        "value": "aadarshrathod04@gmail.com",
+        "evidence": "resume-sourced",
+        "public_use_approved": true
+      },
+      "phone": {
+        "value": "6265147973",
+        "evidence": "resume-sourced",
+        "public_use_approved": false
+      },
+      "location": {
+        "value": "Indore, India",
+        "evidence": "resume-sourced"
+      },
+      "relocation": {
+        "value": "Open to Relocation",
+        "evidence": "user-confirmed",
+        "current_preference_confirmed": true
+      }
+    }
+  },
+  "education": [
+    {
+      "institution": "Chameli Devi Group of Institutions (CDGI)",
+      "affiliation": "RGPV, Bhopal",
+      "degree": "Bachelor of Technology (B.Tech)",
+      "field": "Artificial Intelligence and Data Science",
+      "dates_shown": "2022 - Jul 2026",
+      "evidence": "resume-sourced",
+      "completion_date": "July 2026",
+      "graduation_year": 2026,
+      "cgpa": 6.9,
+      "degree_completed": true,
+      "completion_evidence": "user-confirmed"
+    }
+  ],
+  "experience": [
+    {
+      "title": "MERN Stack Developer Intern",
+      "organization": "Logical softTech",
+      "location": "Indore",
+      "dates_shown": "Jul 2026 - Nov 2026",
+      "evidence": "resume-sourced",
+      "highlights": [
+        "Built e-commerce backend features with Node.js, Express.js, and MongoDB.",
+        "Implemented order processing behavior for stock updates and cart clearing after successful orders.",
+        "Contributed to Razorpay order creation and payment verification.",
+        "Debugged JWT-protected requests and issues involving environment variables, cart totals, and CORS."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "E-Commerce Web Application",
+      "year": 2026,
+      "evidence": "resume-sourced",
+      "technologies": ["React.js", "JavaScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Axios", "Razorpay"],
+      "resume_claims": [
+        "Built product listing, category navigation, and product-detail pages with reusable React components.",
+        "Connected REST APIs for authentication, product data, cart, and wishlist with token-based login and registration.",
+        "Integrated Razorpay checkout and managed global state with React Hooks and Context API.",
+        "Tested API endpoints in Postman before UI integration."
+      ]
+    },
+    {
+      "name": "E-Commerce Admin Management Dashboard",
+      "year": 2026,
+      "evidence": "resume-sourced",
+      "technologies": ["React.js", "React Router DOM", "Node.js", "Express.js", "MongoDB", "JWT"],
+      "resume_claims": [
+        "Built dashboard layout with sidebar navigation, header, reusable components, and widgets.",
+        "Implemented admin JWT authentication and protected routes.",
+        "Built product-management interfaces and sections for statistics, recent orders, and low-stock alerts."
+      ]
+    },
+    {
+      "name": "SmartSociety",
+      "description": "AI-powered Society Management System",
+      "evidence": "user-confirmed",
+      "repository": "separate GitHub repository; location not recorded here",
+      "allowed_action": "context-only; no inspect, modify, deploy, link, or push without separate approval",
+      "contribution_confirmed": false,
+      "public_claim_approved": false
+    }
+  ],
+  "skills_listed_in_resume": {
+    "languages": ["JavaScript (ES6+)", "HTML5", "CSS3"],
+    "frameworks_and_web": ["React.js", "Node.js", "Express.js", "RESTful APIs", "MVC Architecture"],
+    "authentication_and_payments": ["JWT", "Protected Routes", "Role-Based Authorization", "Razorpay"],
+    "developer_tools": ["Git", "GitHub", "Postman", "Axios", "Multer", "npm"],
+    "databases": ["MongoDB", "Mongoose", "MySQL"],
+    "additional": ["React Hooks", "Context API", "Async JavaScript", "Responsive Web Design"],
+    "soft_skills": ["Teamwork", "Team Leadership", "Collaboration", "Problem-Solving"]
+  },
+  "leadership_and_certificates": [
+    {
+      "item": "Public Relations Manager (PRM), Citronics 2K26, CDGI Indore",
+      "evidence": "resume-sourced",
+      "detail": "Led and coordinated a team of 300+ members for the college annual tech fest."
+    },
+    {
+      "item": "Git & GitHub Essentials - Version Control and Collaborative Development Workflows",
+      "evidence": "resume-sourced"
+    }
+  ],
+  "learning_state": {
+    "iist_module_08_theory": "complete",
+    "iist_module_09_theory": "complete",
+    "current_module": "Module 10 - personal career repository and confirmed profile setup",
+    "module_11_lunarlander_training": "planned; deferred",
+    "future_ml_topics": ["supervised learning", "unsupervised learning", "linear regression", "logistic regression", "trees", "random forests", "spaCy", "NLP", "Streamlit", "Render", "Vercel"],
+    "python_math_ml_level": "not yet assessed"
+  },
+  "career_direction": {
+    "primary": "MERN Stack / Full Stack Development with AI integration",
+    "immediate_priority": "Get a Full Stack Developer or MERN Stack Developer job",
+    "long_term_goal": "Become an AI-powered Full Stack Developer by learning Machine Learning, Deep Learning, Generative AI, RAG, AI Agents, and Python",
+    "user_confirmed_knowledge": ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "JWT", "Razorpay"],
+    "knowledge_depth_assessed": false,
+    "availability": "Immediate joining",
+    "location_preference": {
+      "primary": "Indore",
+      "relocation": "Open to Pune and other suitable IT cities for a good career opportunity"
+    },
+    "work_modes": ["Remote", "Hybrid", "Work-from-office"],
+    "job_search_or_application_authorized": false
+  },
+  "approved_professional_use": {
+    "github": {
+      "url": "https://github.com/aadarshrathod",
+      "approved_for_professional_use": true,
+      "verification_status": "user-provided; project links require separate verification"
+    },
+    "professional_email": {
+      "value": "aadarshrathod04@gmail.com",
+      "approved_for_cv_and_professional_profile": true
+    },
+    "linkedin": {
+      "url": null,
+      "verification_status": "user-confirmed pending; not found in current resume embedded links",
+      "approved_for_use_after_verification": true
+    },
+    "mobile": {
+      "source": "existing resume",
+      "allowed_uses": ["CVs", "job applications"],
+      "public_website_allowed": false
+    },
+    "location": {
+      "value": "Indore, Madhya Pradesh, India",
+      "approved_for_professional_profile": true
+    },
+    "publication_restrictions": [
+      "Do not publish mobile number on public websites.",
+      "Do not publish residential address.",
+      "Do not publish private documents or other sensitive information.",
+      "Ask for approval before publishing any profile change.",
+      "Use only verified project links."
+    ]
+  },
+  "approval_boundaries": {
+    "job_applications": false,
+    "public_profile_changes": false,
+    "deployment": false,
+    "github_push": false,
+    "smart_society_repository_changes": false
+  },
+  "source": {
+    "path": "rough/Aadarsh Tech.pdf",
+    "sha256": "E85BF6C3BD0FDF88BB808764E535FAD6005489FA0390262B9609A7200AA8CEC8",
+    "pages": 1
+  },
+  "next_question": "What was Aadarsh's actual contribution to SmartSociety, and what is allowed to be stated publicly?"
+}
