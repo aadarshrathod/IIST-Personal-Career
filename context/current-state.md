@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-14 (Asia/Calcutta)
 
+## SmartSociety portfolio evidence review
+
+- The live portfolio's SmartSociety card matched the Day 2 complaint results and Aadarsh's implementation commit. Both synthetic screenshots rendered, and the browser opened the public GitHub repository from the card.
+- Model research is complete at the browser-screening stage. GPT-6 Luna is the approved first API pilot candidate. The local card now records completed research and planned complaint AI integration. The local build and browser check passed. [Verification and known limits](../portfolio/changes.md#smartsociety-evidence-and-live-link-check)
+- The local copy is ready for review. Any publication or SmartSociety integration remains a separate authorized task.
+
 ## Approved Cloudflare Pages production release
 
 - Aadarsh approved the named Cloudflare account, new Free Pages project `aadarsh-portfolio`, exact hostname `aadarsh-portfolio.pages.dev`, and manifest beginning `437e95e8cb74`. His approval covered the phone number in both Contact and the downloadable resume.
@@ -110,6 +116,6 @@ Last updated: 2026-12-14 (Asia/Calcutta)
 - The native Colab upload/run UI was not independently re-run in this session; the supplied result bundle and receipt were restored and verified. No personal repository files or secrets were uploaded by this workflow.
 - The existing root `.git` repository was preserved; no nested Git repository was created, and no commit or push was made.
 
-## Next question - ask only this one
+## Next task
 
-Review the [public portfolio](https://aadarsh-portfolio.pages.dev/) using the [deployment record](../deployment.md).
+Review the local SmartSociety wording when Aadarsh requests a portfolio release.

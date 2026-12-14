@@ -41,7 +41,11 @@ function SmartSociety() {
         <p>
           The Express API validates input and checks demo roles on the server. The saved verification
           records 2 of 2 API tests passing and confirms status persistence across browser reloads.
-          Duplicate submissions remain a known gap. AI features are planned.
+          Duplicate submissions remain a known gap.
+        </p>
+        <p>
+          AI model research is complete and included a two-model test on synthetic complaints.
+          AI integration for complaint categorization and summarization is planned.
         </p>
         <Tags items={['React', 'Vite', 'Express', 'MongoDB', 'Mongoose']} />
         <RepoLink name="SmartSociety" label="SmartSociety on GitHub" />
