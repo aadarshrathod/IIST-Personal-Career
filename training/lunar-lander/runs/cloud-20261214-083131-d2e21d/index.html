@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>LunarLander: actual training run</title>
+<style>body{font:18px/1.6 system-ui;background:#f4f1e8;color:#171919;max-width:1100px;margin:32px auto;padding:20px}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.1}.replays{display:grid;grid-template-columns:1fr 1fr;gap:24px}img{width:100%}
+table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left}.score{font-size:24px;font-weight:700}a{color:inherit}
+@media(max-width:650px){.replays{grid-template-columns:1fr}}</style>
+<h1>Moon par lander utarna seekho.</h1><p>Actual PPO training run. 501,760 new steps on CPU.</p>
+<p class="score">Matched-seed average return: random -187.2, trained 221.5.</p>
+<div class="replays"><section><h2>Bina training: random</h2><img src="random.gif" alt="Random-policy LunarLander replay"></section>
+<section><h2>Training ke baad: PPO</h2><img src="trained.gif" alt="Trained PPO LunarLander replay"></section></div>
+<p>Dono replays first evaluation seed 10000 ke hain. Best episode choose nahi kiya.
+One run simulation demo hai; har landing successful hona ya dusre seeds par same score aana guaranteed nahi.</p>
+<table><thead><tr><th>Evaluation seed</th><th>Random return</th><th>Trained return</th></tr></thead><tbody><tr><td>10000</td><td>-121.7</td><td>217.3</td></tr><tr><td>10001</td><td>-400.8</td><td>235.8</td></tr><tr><td>10002</td><td>-153.8</td><td>260.4</td></tr><tr><td>10003</td><td>-108.1</td><td>192.0</td></tr><tr><td>10004</td><td>-107.6</td><td>216.0</td></tr><tr><td>10005</td><td>-119.0</td><td>204.1</td></tr><tr><td>10006</td><td>-263.0</td><td>208.5</td></tr><tr><td>10007</td><td>-192.6</td><td>235.7</td></tr><tr><td>10008</td><td>-149.5</td><td>203.0</td></tr><tr><td>10009</td><td>-256.4</td><td>242.1</td></tr></tbody></table>
+<p>Starting PPO policy mean: -698.4. The random baseline and the policy at the start of this run are separate comparisons.</p>
+<p><a href="receipt.json">Versions, seed, actual steps aur full result</a> · <a href="training.csv">Training episodes CSV</a></p>
+<p>This is a toy lander simulation, not a physical rover or a real lunar mission.</p></html>

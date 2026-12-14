@@ -1,10 +1,10 @@
 # Intents and Boundaries
 
-Last updated: 2026-12-12 (Asia/Calcutta)
+Last updated: 2026-12-14 (Asia/Calcutta)
 
 ## Current intent
 
-Set up the personal career repository and a confirmed, source-backed profile for Module 10.
+Maintain the personal career repository and source-backed profile, and preserve the verified Module 11 LunarLander cloud experiment as a learning artifact.
 
 ## Confirmed career direction
 
@@ -24,7 +24,7 @@ Set up the personal career repository and a confirmed, source-backed profile for
 - Maintain a linked LLM wiki and session context.
 - Learn ML in a simple, interactive, answer-first teaching loop.
 - Maintain a credible, versioned CV without invented claims.
-- Later conduct LunarLander training in Module 11.
+- Use the restored LunarLander run as a Module 11 learning artifact; run another experiment only after an explicit request.
 - Discuss and build the personal portfolio only after approved public facts and deployment scope are clear.
 - Keep SmartSociety as a separate startup repository and do not modify it from this workflow.
 
@@ -34,5 +34,12 @@ Set up the personal career repository and a confirmed, source-backed profile for
 - LinkedIn, GitHub, LeetCode, or other public-profile changes.
 - Deployment or publication.
 - GitHub push, pull request, repository transfer, or ownership change.
-- Actual LunarLander training.
+- Any additional or local LunarLander training/retraining without an explicit request.
 - Any SmartSociety repository action.
+
+## LunarLander setup boundary recorded on 2026-12-14
+
+- Keep the official training pack and training-only snapshot inside this existing repository.
+- Aadarsh explicitly allowed result restoration/verification after reporting that the Module 11 cloud run had completed; this scope exception does not authorize another training run.
+- The native Colab UI was not independently re-run in this session; the supplied Linux cloud receipt and result ZIP are preserved as the evidence available here.
+- Do not upload profile files, CVs, private documents, `AGENTS.md`, credentials, or secrets to cloud runtimes.

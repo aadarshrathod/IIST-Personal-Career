@@ -1,0 +1,17 @@
+{
+  "kind": "iist-training-results-v2",
+  "repo_name": "IIST-Personal-Career",
+  "snapshot_id": "477715ed3e32a308a3637baee666bd08800b1c99979ce216bf47b11d88c2de7e",
+  "source_commit": "f8e6c8eff2c3414411b1cf76c45db2dd6026e5e9",
+  "run_id": "cloud-20261214-083131-d2e21d",
+  "files": {
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/model.zip": "1a0a060dab6dda2355e49ab5dbb38d5e9a478108701b9104959324d8481a2356",
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/starting_model.zip": "24f417b355a61c2207812ec7c725e8bc0cb2b0846b2d5bdb9dd24052d38e637c",
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/training.csv": "a887f1e6be93672611ecd1b100c83ac43730e7a3afd14d6d9045d09f6b1cdd26",
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/receipt.json": "748be5f6a2de923908b7d854fed39714b2b1ce1bb106fbac4930dad1ae63be67",
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/train-source.py": "706eb4e5be525b67f0dfd2c86da2da546645b1c00a4ffc172e6cfdfaabf7150a",
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/random.gif": "f9fcd517b40f8eeb38d6dd9c687812811aaa7288a865843c4fadcff1838cb606",
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/trained.gif": "206c327df62a92209750c959defdd39941cd82580b8710bd930a11f715ef8aae",
+    "training/lunar-lander/runs/cloud-20261214-083131-d2e21d/index.html": "8031fb415df4f8e6ac4642b923a7fbe8081c3e49ad49be4d4b980670d2684106"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-11-27",
+  "scope": "Both notebook common-code paths executed locally, including dependency install, headless rendering, training, evaluation, reload, result bundle and same-repo restore. Colab upload/download UI and Kaggle hosted input/output UI were not executed.",
+  "training_script_sha256": "706eb4e5be525b67f0dfd2c86da2da546645b1c00a4ffc172e6cfdfaabf7150a",
+  "bridge_sha256": "9e55f9324623af860cfedd9b7a00830a0441d28f01366b80b873927f250f54a1",
+  "runs": [
+    {
+      "notebook": "Colab",
+      "notebook_sha256": "eb1c566cdd4eb6266a307974dbe72c230a080585f4c7febcb2cd6b720d87de7d",
+      "input_mode": "uploaded ZIP auto-discovery",
+      "execution": "local Python notebook kernel",
+      "native_hosted_runtime": false,
+      "installation_cell": true,
+      "requested_steps": 2048,
+      "actual_steps": 2048,
+      "evaluation_episodes": 2,
+      "matched_seeds": [
+        10000,
+        10001
+      ],
+      "saved_model_reloaded": true,
+      "gif_frames": {
+        "random.gif": 23,
+        "trained.gif": 20
+      },
+      "restored_to_original_repo": true,
+      "duplicate_restore_rejected": true,
+      "elapsed_seconds": 7.73,
+      "versions": {
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2",
+        "torch": "2.15.0",
+        "numpy": "2.5.5",
+        "pillow": "13.0.0"
+      }
+    },
+    {
+      "notebook": "Kaggle",
+      "notebook_sha256": "85c9cdc44aa993332985c0a72cece40142c02a6757d9d9a0801dbaf6431fdf98",
+      "input_mode": "extracted read-only Kaggle dataset auto-discovery",
+      "execution": "local Python notebook kernel",
+      "native_hosted_runtime": false,
+      "installation_cell": true,
+      "requested_steps": 2048,
+      "actual_steps": 2048,
+      "evaluation_episodes": 2,
+      "matched_seeds": [
+        10000,
+        10001
+      ],
+      "saved_model_reloaded": true,
+      "gif_frames": {
+        "random.gif": 23,
+        "trained.gif": 20
+      },
+      "restored_to_original_repo": true,
+      "duplicate_restore_rejected": true,
+      "elapsed_seconds": 5.3,
+      "versions": {
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2",
+        "torch": "2.15.0",
+        "numpy": "2.5.5",
+        "pillow": "13.0.0"
+      }
+    }
+  ]
+}

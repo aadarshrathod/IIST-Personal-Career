@@ -1,0 +1,7 @@
+# Keep the managed runtime's compatible PyTorch/NumPy/Pillow; record actual versions.
+swig==4.5.1
+gymnasium[box2d]==1.4.0
+stable-baselines3==2.9.2
+torch>=2.8,<3
+numpy>=1.26,<3
+pillow>=10,<14

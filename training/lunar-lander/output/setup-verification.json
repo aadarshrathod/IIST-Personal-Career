@@ -1,0 +1,58 @@
+{
+  "status": "local_setup_passed_hosted_colab_pending",
+  "date": "2026-12-14",
+  "timezone": "Asia/Calcutta",
+  "training_started": false,
+  "source_url": "https://iist.softinator.org/downloads/IIST-LunarLander-Demo.zip",
+  "official_zip_sha256": "a7de4ac2ec6d8e743b4de275cd26e3ca5c21d5b4922ec5f06d49cc41d58a5dea",
+  "official_zip_required_files": {
+    "train.py": true,
+    "cloud_bridge.py": true,
+    "requirements-cloud.txt": true,
+    "README-CLOUD.md": true,
+    "IIST-LunarLander-Colab.ipynb": true
+  },
+  "matching_hashes": {
+    "train.py": "706eb4e5be525b67f0dfd2c86da2da546645b1c00a4ffc172e6cfdfaabf7150a",
+    "cloud_bridge.py": "9e55f9324623af860cfedd9b7a00830a0441d28f01366b80b873927f250f54a1",
+    "requirements-cloud.txt": "f80050856787e831a25f8c8526bc8f847c746de60007fea7d76caba0d038ba71",
+    "README-CLOUD.md": "9a45dba0a1ee79c187608375864db57055352c4151c4f512d677f04817563e25",
+    "IIST-LunarLander-Colab.ipynb": "eb1c566cdd4eb6266a307974dbe72c230a080585f4c7febcb2cd6b720d87de7d"
+  },
+  "snapshot": {
+    "path": "training/lunar-lander/output/training-snapshot.zip",
+    "sha256": "843fe32a61cd3e2a1ec2c07aca0efdfdf4de3432fcfd25f85b87132d11864fc4",
+    "snapshot_id": "477715ed3e32a308a3637baee666bd08800b1c99979ce216bf47b11d88c2de7e",
+    "entries": [
+      "snapshot.json",
+      "training/lunar-lander/train.py",
+      "training/lunar-lander/cloud_bridge.py",
+      "training/lunar-lander/requirements-cloud.txt"
+    ],
+    "personal_profile_cv_private_documents_and_secrets_included": false
+  },
+  "local_environment": {
+    "python": "3.12.8",
+    "versions": {
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "2.9.2",
+      "torch": "2.15.0+cpu",
+      "numpy": "2.5.5",
+      "pillow": "13.0.0",
+      "swig": "4.5.1",
+      "pygame-ce": "2.5.8",
+      "box2d": "2.3.10"
+    },
+    "headless_render": {
+      "passed": true,
+      "env_id": "LunarLander-v3",
+      "render_mode": "rgb_array",
+      "frame_shape": [400, 600, 3],
+      "frame_dtype": "uint8"
+    }
+  },
+  "hosted_colab": {
+    "status": "not_completed",
+    "reason": "The matching notebook was opened in Colab and the native file picker was prepared, but the automation could not activate the picker Open button. No personal repository files or secrets were uploaded, and no hosted result is claimed."
+  }
+}

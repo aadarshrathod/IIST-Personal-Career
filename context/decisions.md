@@ -1,6 +1,6 @@
 # Decisions
 
-Last updated: 2026-12-12 (Asia/Calcutta)
+Last updated: 2026-12-14 (Asia/Calcutta)
 
 ## 2026-12-12 - Module 10 scope
 
@@ -69,3 +69,25 @@ Last updated: 2026-12-12 (Asia/Calcutta)
 - Recorded gaps for jQuery, database performance, schema/documentation, unit testing, and Agile/Scrum/methodology evidence.
 - Created v0.2 as a tailored private draft while preserving master v0.1.
 - Compiled and verified v0.2 with Tectonic. No unsupported skills, project links, LinkedIn URL, SmartSociety claim, or application action was added.
+
+## 2026-12-14 - LunarLander setup-only verification
+
+- The official IIST training ZIP was preserved in the existing repository; no new Git repository was created and SmartSociety remained untouched.
+- The working training area uses the matching `train.py`, `cloud_bridge.py`, `requirements-cloud.txt`, `README-CLOUD.md`, and `IIST-LunarLander-Colab.ipynb`. The notebook metadata hashes match the working source files.
+- `cloud_bridge.py prepare` created `training/lunar-lander/output/training-snapshot.zip`. The snapshot contains only the three training source files plus `snapshot.json`; profile, CV, private documents, full `AGENTS.md`, and secrets are excluded by design.
+- Local setup and the headless Box2D render smoke check passed. Seed `10000` initial observation was retrieved from the actual `LunarLander-v3` environment and recorded.
+- Hosted Colab setup remains pending because the native file-picker `Open` action could not be completed through automation. This is not recorded as a successful hosted run.
+- Actual training, model generation, evaluation, replay, results restore, commit, and push were not performed.
+
+## 2026-12-14 - LunarLander cloud result restored and verified
+
+- Aadarsh explicitly changed the scope for this session by confirming that a Google Colab LunarLander run had completed and asking for its result ZIP to be restored. No local training or retraining was authorized or performed.
+- `training/lunar-lander/output/cloud-20261214-083131-d2e21d-results.zip` was restored with the existing `cloud_bridge.py` workflow to `training/lunar-lander/runs/cloud-20261214-083131-d2e21d/`. The bridge rejected neither lineage nor identity, and the unique run was not overwritten.
+- Snapshot lineage `477715ed3e32a308a3637baee666bd08800b1c99979ce216bf47b11d88c2de7e` and source hash `706EB4E5BE525B67F0DFD2C86DA2DA546645B1C00A4FFC172E6CFDFAABF7150A` were verified. Restored `train-source.py`, working `train.py`, and the snapshot registry agree; working `cloud_bridge.py` is `9E55F9324623AF860CFEDD9B7A00830A0441D28F01366B80B873927F250F54A1`.
+- The cloud receipt records `500,000` requested and `501,760` actual PPO steps, CPU device, training seed `42`, ten matched evaluation seeds, random mean `-187.2260`, starting-policy mean `-698.4163`, and trained mean `221.4895`.
+- Full cloud receipt rewards by seed (`random / starting-policy / trained`) are: `10000: -121.6825 / -579.4799 / 217.3479`; `10001: -400.7964 / -572.5347 / 235.7705`; `10002: -153.7578 / -577.5503 / 260.3997`; `10003: -108.1321 / -914.3061 / 192.0061`; `10004: -107.5973 / -813.7897 / 215.9527`; `10005: -118.9565 / -761.4957 / 204.1165`; `10006: -262.9550 / -611.9961 / 208.4606`; `10007: -192.5729 / -674.0176 / 235.7201`; `10008: -149.4557 / -883.9387 / 203.0039`; `10009: -256.3540 / -595.0546 / 242.1165`.
+- `starting_model.zip` and `model.zip` both reload successfully; their recorded timestep counts are `0` and `501,760`. `training.csv` is present with 1,306 logged rows and a last logged step of `501,040`.
+- `random.gif` and `trained.gif` were verified as readable 450x300 GIFs with 23 and 168 frames. This verifies replay artifacts, not universal successful landing.
+- A local Windows evaluation of the reloaded model was intentionally not treated as a cloud-result replacement because it differed slightly from the Linux receipt (maximum return difference about `0.906`, and a few episode lengths differed). The cloud receipt remains authoritative for the recorded cloud run.
+- No next experiment was selected; the reason is that this session was limited to result restoration and verification, and Aadarsh explicitly said not to retrain.
+- No public profile, external account, deployment, application, SmartSociety repository, commit, or push was changed.
