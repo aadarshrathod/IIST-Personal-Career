@@ -1,5 +1,5 @@
 schema_version: "0.1"
-last_updated: "2026-12-12"
+last_updated: "2026-12-14"
 timezone: Asia/Calcutta
 profile_status: private_working_profile
 person:
@@ -16,8 +16,10 @@ person:
       public_use_approved: true
     phone:
       value: "6265147973"
-      evidence: resume-sourced
-      public_use_approved: false
+      evidence: resume-sourced and user-confirmed for the local portfolio and approved Cloudflare Pages release
+      local_portfolio_use_approved: true
+      public_use_approved: true
+      public_use_scope: Contact section and downloadable resume in the approved aadarsh-portfolio.pages.dev release
     location:
       value: Indore, India
       evidence: resume-sourced
@@ -50,20 +52,26 @@ experience:
       - Debugged JWT-protected requests and issues involving environment variables, cart totals, and CORS.
 projects:
   - name: E-Commerce Web Application
+    verified_portfolio_repo: https://github.com/aadarshrathod/E-commerce-admin-dashbord
+    portfolio_repo_scope: Express and MongoDB backend; storefront details remain resume-sourced
     year: 2026
     evidence: resume-sourced
     technologies: [React.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB, Axios, Razorpay]
   - name: E-Commerce Admin Management Dashboard
+    verified_portfolio_repo: https://github.com/aadarshrathod/Admin-Pannel-
+    portfolio_repo_scope: React admin frontend; dashboard figures are sample data
     year: 2026
     evidence: resume-sourced
     technologies: [React.js, React Router DOM, Node.js, Express.js, MongoDB, JWT]
   - name: SmartSociety
-    description: AI-powered Society Management System
-    evidence: user-confirmed
-    repository: separate GitHub repository; location not recorded here
-    allowed_action: context-only; no inspect, modify, deploy, link, or push without separate approval
-    contribution_confirmed: false
-    public_claim_approved: false
+    description: Local complaint-management MVP; AI is a planned direction
+    evidence: approved by Aadarsh on 2026-12-14; verified from source, commits, and saved test evidence
+    repository: https://github.com/aadarshrathod/SmartSociety
+    allowed_action: read-only inspection and portfolio use of approved facts, verified link, and synthetic-data screenshots; modifications and deployment require approval
+    technologies: [React, Vite, Express, MongoDB, Mongoose]
+    contribution: Resident complaint form, caretaker queue and status updates, server-side demo role checks and validation, and resident status read-back
+    contribution_confirmed: true
+    public_claim_approved: true
 skills_listed_in_resume:
   languages: [JavaScript (ES6+), HTML5, CSS3]
   frameworks_and_web: [React.js, Node.js, Express.js, RESTful APIs, MVC Architecture]
@@ -82,7 +90,7 @@ learning_state:
   iist_module_08_theory: complete
   iist_module_09_theory: complete
   current_module: Module 10 - personal career repository and confirmed profile setup
-  module_11_lunarlander_training: planned; deferred
+  module_11_lunarlander_training: one completed cloud run; Google Colab reported by Aadarsh; receipt and replay lineage verified; additional training deferred
   future_ml_topics: [supervised learning, unsupervised learning, linear regression, logistic regression, trees, random forests, spaCy, NLP, Streamlit, Render, Vercel]
   python_math_ml_level: not yet assessed
 career_direction:
@@ -101,7 +109,7 @@ approved_professional_use:
   github:
     url: https://github.com/aadarshrathod
     approved_for_professional_use: true
-    verification_status: user-provided; project links require separate verification
+    verification_status: account and three project URLs verified for the portfolio
   professional_email:
     value: aadarshrathod04@gmail.com
     approved_for_cv_and_professional_profile: true
@@ -111,13 +119,14 @@ approved_professional_use:
     approved_for_use_after_verification: true
   mobile:
     source: existing resume
-    allowed_uses: [CVs, job applications]
-    public_website_allowed: false
+    allowed_uses: [CVs, job applications, local portfolio Contact section, approved public portfolio Contact section and downloadable resume]
+    public_website_allowed: true
+    public_website_scope: Approved release at aadarsh-portfolio.pages.dev, deployment 8a24dcdf-fe4a-42e0-8423-748c6a8cb463
   location:
     value: Indore, Madhya Pradesh, India
     approved_for_professional_profile: true
   publication_restrictions:
-    - Do not publish mobile number on public websites.
+    - Public use of the mobile number outside the approved Cloudflare portfolio release requires separate approval.
     - Do not publish residential address.
     - Do not publish private documents or other sensitive information.
     - Ask for approval before publishing any profile change.
@@ -126,10 +135,11 @@ approval_boundaries:
   job_applications: false
   public_profile_changes: false
   deployment: false
+  approved_deployment_exception: One Cloudflare Pages production release at aadarsh-portfolio.pages.dev, manifest 437e95e8cb74
   github_push: false
   smart_society_repository_changes: false
 source:
   path: rough/Aadarsh Tech.pdf
   sha256: E85BF6C3BD0FDF88BB808764E535FAD6005489FA0390262B9609A7200AA8CEC8
   pages: 1
-next_question: "What was Aadarsh's actual contribution to SmartSociety, and what is allowed to be stated publicly?"
+next_question: "When ready, what LinkedIn URL should be verified for portfolio use?"

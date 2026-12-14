@@ -7,8 +7,9 @@ This is Aadarsh Rathod's private working repository for learning, career context
 - Module 08 theory: complete, confirmed by Aadarsh.
 - Module 09 theory: complete, confirmed by Aadarsh.
 - Module 10: personal-career repository and confirmed-profile setup in progress.
-- Module 11: LunarLander training planned; not started in this setup.
-- SmartSociety: separate AI-powered Society Management System repository; out of scope and untouched.
+- Module 11: completed cloud LunarLander run restored and verified. Further training remains approval-gated.
+- Portfolio: the approved production build is live on [Cloudflare Pages](https://aadarsh-portfolio.pages.dev/). [Deployment record](deployment.md) · [Local run instructions](website/README.md)
+- SmartSociety: separate repository. Read-only project evidence was approved for the portfolio.
 - External actions: no job application, public-profile edit, deployment, reminder, or GitHub push without explicit approval.
 
 ## Start here

@@ -91,3 +91,36 @@ Last updated: 2026-12-14 (Asia/Calcutta)
 - A local Windows evaluation of the reloaded model was intentionally not treated as a cloud-result replacement because it differed slightly from the Linux receipt (maximum return difference about `0.906`, and a few episode lengths differed). The cloud receipt remains authoritative for the recorded cloud run.
 - No next experiment was selected; the reason is that this session was limited to result restoration and verification, and Aadarsh explicitly said not to retrain.
 - No public profile, external account, deployment, application, SmartSociety repository, commit, or push was changed.
+
+## 2026-12-14 - Portfolio content approval and evidence
+
+- Aadarsh first approved the public introduction, education, technical skills, internship and project claims, GitHub profile, professional email, and a phone-free copy of the master CV v0.1. That approval applies to the prepared portfolio assets. Deployment and Git actions remain outside scope.
+- Aadarsh separately authorized read-only inspection of SmartSociety, the e-commerce backend, and the admin frontend. After inspection, he approved the evidence-backed claims, public GitHub links, and synthetic-data screenshots.
+- SmartSociety is represented by its current complaint-management MVP, saved verification, and known duplicate gap. AI is a planned direction. The e-commerce storefront details come from the CV, and the public repositories support the backend and admin frontend. The admin dashboard displays sample figures.
+- The LunarLander case study credits IIST for the notebook and workflow and Aadarsh for running it in Colab and supplying the results bundle. The saved cloud receipt is the source for the displayed returns and evaluation settings. No training was run in this portfolio task.
+- LinkedIn remains pending. No inferred URL is included.
+
+## 2026-12-14 - Windows host preview
+
+- Start Vite from a normal Windows PowerShell session when the portfolio must be reachable from regular Chrome. The AppContainer test bound 4317 but host loopback HTTP timed out. Starting the same installed Vite on the Windows host returned HTTP 200 and loaded the rendered site in Chrome.
+- Use 127.0.0.1:4317 for development. The fix uses a local-only listener and preserves Windows network settings.
+
+## 2026-12-14 - Portfolio Contact, CV, and skills update
+
+- Aadarsh authorized his confirmed number in the local portfolio Contact section and approved the attached PDF as the new CV download. Publication remains separately approval-gated.
+- The attached PDF matches the preserved original resume. The portfolio uses the exact supplied bytes and retains master v0.1 and its former phone-free download.
+- Git, GitHub, Postman, Axios, Multer, and npm are supported by both the supplied resume and confirmed profile. The local build and browser results are in [portfolio/changes.md](../portfolio/changes.md).
+
+## 2026-12-14 - Portfolio hero update
+
+- Use Aadarsh's exact supplied introduction and supporting line. Add **OPEN FOR WORK** next to the existing role label.
+- Use the supplied photo as the primary hero visual and keep the blueprint artwork as a background accent. The photo is for the local portfolio hero. Publication remains approval-gated.
+
+## 2026-12-14 - Portfolio portrait replacement
+
+- Use the newly supplied PNG byte for byte in the existing hero frame. Keep the previous JPEG and retain the website's current presentation and motion.
+
+## 2026-12-14 - Cloudflare Pages publication
+
+- Aadarsh approved manifest `437e95e8cb74` for the new Free Pages project `aadarsh-portfolio` at the exact `aadarsh-portfolio.pages.dev` hostname. The approval covers the portrait, phone in Contact, and the phone in the supplied downloadable resume for this release.
+- Direct Upload published only the audited static build. The initial Workers delegation and later CLI authentication error did not upload the site. The dashboard upload succeeded on the approved Pages project. [Deployment record](../deployment.md)

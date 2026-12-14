@@ -2,6 +2,49 @@
 
 Last updated: 2026-12-14 (Asia/Calcutta)
 
+## Approved Cloudflare Pages production release
+
+- Aadarsh approved the named Cloudflare account, new Free Pages project `aadarsh-portfolio`, exact hostname `aadarsh-portfolio.pages.dev`, and manifest beginning `437e95e8cb74`. His approval covered the phone number in both Contact and the downloadable resume.
+- Wrangler created the confirmed Pages project. The dashboard published the audited ZIP after the Wrangler upload stopped at an OAuth session error. Cloudflare reports success for production deployment `8a24dcdf-fe4a-42e0-8423-748c6a8cb463`.
+- The [public portfolio](https://aadarsh-portfolio.pages.dev/) passed Chrome desktop and mobile checks. All 18 files matched the approved release manifest over HTTPS. [Deployment record and manual commands](../deployment.md)
+- No paid plan, custom domain, Git connection, Git commit or push, job application, or additional training was part of this deployment.
+
+## Portfolio portrait replacement
+
+- Aadarsh supplied `Professional Portrait on Navy Gradient.png` to replace only the hero image. The website uses the exact attached PNG and preserves the frame, border, glow, layout, and animations. The previous JPEG remains on disk.
+- The production build passed. Windows Chrome before-and-after comparisons passed at 1440 × 1000, 390 × 844, and 320 × 720. [Change record](../portfolio/changes.md#portrait-replacement)
+- The update stayed local. No training, application, external profile edit, Git commit or push, or deployment took place.
+
+## Portfolio hero update
+
+- Aadarsh provided the hero introduction, supporting line, **OPEN FOR WORK** status, and the portrait JPEG. The portrait is now the primary visual, surrounded by the original blueprint background accents.
+- The Vite production build passed. The Windows-host page passed Chrome layout checks at 1440 × 1000, 768 × 1024, 390 × 844, and 320 × 720. The project sections, contact details, and resume link were preserved. [Changes and checks](../portfolio/changes.md)
+- The hero update stayed local. No external account changes, deployment, Git commit or push, applications, or additional training took place.
+
+## Portfolio Contact, CV, and skills update
+
+- Aadarsh confirmed the phone number for the local portfolio Contact section and supplied `Aadarsh tech F.pdf` for the existing CV button. This named attachment matches the preserved original resume by SHA-256. Master v0.1 and its previous phone-free portfolio copy were preserved.
+- Developer Tools now uses the six items supported by the supplied resume and confirmed profile. The site reuses the previous layout, project sections and motion behavior.
+- The production build passed. Chrome passed checks at 1440 × 1000, 390 × 844, and 320 × 720, including the contact links and hash verification of the downloaded PDF. Normal Windows Chrome showed the updated page. The host Vite server was left running at `http://127.0.0.1:4317/`. [Changes and test results](../portfolio/changes.md)
+- Work stayed local. No Git commit, push, Cloudflare deployment, external account change, or additional training was performed.
+
+## Windows Chrome startup
+
+- When the browser issue was reported, neither port 4317 nor the previous preview port 4173 had a listening server. Node.js 24.18.1, npm 12.0.2, and the locked portfolio dependencies were present.
+- Vite started in Codex with an AppContainer token and appeared as listening on 127.0.0.1:4317 from the Windows host. The host HTTP request timed out. npm registry access returned ENOTFOUND inside AppContainer and returned PONG on the Windows host.
+- Stopped the sandbox test process and started Vite 7.3.8 as a detached Windows host process bound to 127.0.0.1:4317. The host returned HTTP 200 and the existing Windows Chrome window rendered the portfolio at that URL. The development server and verified Chrome tab were left open.
+- The fix was the process launch environment. Website source, dependencies, and Windows network settings were preserved. No deployment, external repository change, or additional training was performed.
+
+## Portfolio build and verification
+
+- Aadarsh approved the public profile shortlist, the phone-free master CV v0.1 copy, and then the verified project claims, links, and synthetic-data screenshots after read-only inspection.
+- The React/Vite source is in `website/` and the production output is in `build/website/`. The page uses the saved design reference and includes the profile, internship, technical skills, contact, and approved CV download.
+- SmartSociety is shown as a complaint-management MVP. The e-commerce storefront is CV-sourced, and the verified GitHub projects provide evidence for the backend and admin frontend. The admin screenshots use sample figures.
+- The LunarLander project displays the saved cloud metrics, seed-by-seed results, and both original GIF replays. Workshop code is credited to IIST and Aadarsh is credited for the Colab run and result bundle.
+- Chrome 158 passed desktop at 1440×1000 and mobile at 390×844 and 320×720. Local navigation, screenshots, both replays, the evaluation table, the actual CV download, and reduced-motion behavior passed. Four public GitHub links returned HTTP 200 in Chrome. The local Vite development page also rendered.
+- The build audit matched all 17 expected files, all 30 published returns, both GIF hashes, and the phone-free PDF. Private job, study, and CV files, raw model/training artifacts, and secret files were outside the build.
+- Portfolio work stayed local. No changes were made to external accounts, profiles, inspected repositories, Git history, or deployment. No jobs were applied for and no LunarLander training was started.
+
 ## Confirmed in this session
 
 - Name: Aadarsh Rathod.
@@ -18,7 +61,7 @@ Last updated: 2026-12-14 (Asia/Calcutta)
 - Location preference: Indore primary; open to relocating to Pune or other suitable IT cities for a good career opportunity.
 - Comfortable work modes: remote, hybrid, and work-from-office.
 - Approved professional-use details: GitHub account URL, professional email, and Indore location.
-- Mobile number is restricted to CVs and job applications; it must not be published on public websites.
+- Aadarsh approved the mobile number for CVs, job applications, and the local portfolio Contact section. Public website publication requires separate approval.
 - Residential address, private documents, and other sensitive information must not be published.
 - Existing resume embedded-link check found email and GitHub only; no LinkedIn hyperlink was present.
 - LinkedIn remains pending by Aadarsh's choice and is omitted from the private CV v0.1 draft.
@@ -42,8 +85,8 @@ Last updated: 2026-12-14 (Asia/Calcutta)
 - Both saved models reload successfully with Stable-Baselines3: `starting_model.zip` reports `0` timesteps and `model.zip` reports `501,760` timesteps. The restored model and starting model hashes are recorded in the result manifest.
 - The restored `random.gif` and `trained.gif` are readable 450x300 GIFs with 23 and 168 frames respectively. Their presence/readability was verified; no claim is made that every episode lands successfully.
 - A local Windows re-evaluation of the reloaded final model was also run without training. It was not bit-exact with the cloud receipt (maximum return difference about `0.906`, with a few episode lengths differing), so the cloud receipt remains the recorded cloud result and the local run is recorded only as a platform-dependent reload check.
-- SmartSociety is a separate GitHub repository for an AI-powered Society Management System and is out of scope.
-- No job application, public-profile change, deployment, or GitHub push is approved.
+- SmartSociety remains a separate project repository. Approved portfolio evidence covers its current complaint-management MVP.
+- There is no standing approval for job applications, public-profile changes, subsequent deployments, or GitHub pushes. The specific production release approved above is complete.
 
 ## Completed setup
 
@@ -56,7 +99,7 @@ Last updated: 2026-12-14 (Asia/Calcutta)
 ## Not done
 
 - No external account was opened or changed.
-- No SmartSociety file or repository was touched.
+- No SmartSociety file or repository was modified. The portfolio review read the approved evidence.
 - The original CV source was not overwritten; no final PDF was compiled, exported, uploaded, or published.
 - A private CV v0.1 source draft was created; its PDF build remains blocked by local MiKTeX configuration.
 - The compiled v0.1 PDF is available through the Tectonic fallback; MiKTeX remains a separate local configuration issue.
@@ -69,6 +112,4 @@ Last updated: 2026-12-14 (Asia/Calcutta)
 
 ## Next question - ask only this one
 
-What was Aadarsh's actual contribution to SmartSociety, and what is allowed to be stated publicly?
-
-Do not ask the other open questions until Aadarsh answers this one.
+Review the [public portfolio](https://aadarsh-portfolio.pages.dev/) using the [deployment record](../deployment.md).

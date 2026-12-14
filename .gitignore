@@ -1,6 +1,8 @@
 # Personal source documents and raw attachments
 rough/
 *.pdf
+!/website/src/assets/Aadarsh-Rathod-CV-v0.1-public.pdf
+!/website/src/assets/Aadarsh-Rathod-Resume-2026-12-14.pdf
 *.doc
 *.docx
 *.ppt

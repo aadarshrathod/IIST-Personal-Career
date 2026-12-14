@@ -4,7 +4,11 @@ Last updated: 2026-12-14 (Asia/Calcutta)
 
 ## Current intent
 
-Maintain the personal career repository and source-backed profile, and preserve the verified Module 11 LunarLander cloud experiment as a learning artifact.
+Maintain the personal career repository and source-backed profile, and preserve the verified Module 11 LunarLander cloud experiment as a learning artifact. Maintain the local React/Vite portfolio using approved profile facts, project evidence, and the PDF Aadarsh selected for download.
+
+Run the portfolio locally from the normal Windows host when reviewing it in desktop Chrome. Aadarsh approved one production release on `aadarsh-portfolio.pages.dev`. Future public releases require separate approval.
+
+Use Aadarsh's latest supplied PNG as-is in the local portfolio hero, with the existing wording and electric-blue blueprint treatment.
 
 ## Confirmed career direction
 
@@ -15,7 +19,8 @@ Maintain the personal career repository and source-backed profile, and preserve 
 - Location preference: Indore primary; open to Pune or other suitable IT cities for a good career opportunity.
 - Comfortable work modes: remote, hybrid, and work-from-office.
 - Approved for professional use: GitHub account URL, professional email, and Indore location.
-- Mobile number is for CVs and job applications only; residential address, private documents, and other sensitive information stay private.
+- Mobile number is approved for CVs, job applications, and the local portfolio Contact section. Aadarsh also approved it in Contact and the resume for the named Cloudflare Pages release.
+- Residential address, private documents, and other sensitive information stay private.
 - Use only verified project links and ask before publishing any profile change.
 - Job search and applications remain unauthorized until Aadarsh explicitly approves them.
 
@@ -25,17 +30,16 @@ Maintain the personal career repository and source-backed profile, and preserve 
 - Learn ML in a simple, interactive, answer-first teaching loop.
 - Maintain a credible, versioned CV without invented claims.
 - Use the restored LunarLander run as a Module 11 learning artifact; run another experiment only after an explicit request.
-- Discuss and build the personal portfolio only after approved public facts and deployment scope are clear.
 - Keep SmartSociety as a separate startup repository and do not modify it from this workflow.
 
 ## Explicitly not authorized now
 
 - Job applications or recruitment messages.
 - LinkedIn, GitHub, LeetCode, or other public-profile changes.
-- Deployment or publication.
+- Deployment or publication beyond the approved Cloudflare Pages release.
 - GitHub push, pull request, repository transfer, or ownership change.
 - Any additional or local LunarLander training/retraining without an explicit request.
-- Any SmartSociety repository action.
+- Any changes to SmartSociety or the other inspected project repositories. The portfolio session permits read-only inspection and reuse of the approved evidence.
 
 ## LunarLander setup boundary recorded on 2026-12-14
 
